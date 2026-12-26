@@ -2,7 +2,7 @@
  "passage": "2026-12-26",
  "sources": {
   "CardCorpus": "ok",
-  "ICv2": "URLError <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this hos"
+  "ICv2": "ok, 4 date(s)"
  },
  "vus": {
   "icv2|valentine s box": "2027-01-15",
