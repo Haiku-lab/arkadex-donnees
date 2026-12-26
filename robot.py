@@ -1,6 +1,6 @@
 """Robot quotidien d'Arkadex, sans Claude : complète sorties.json.
 
-Sources : calendrier ICv2 (États-Unis), robot KKS (France).
+Source : calendrier ICv2 (États-Unis).
 Garde-fou : une série déjà présente dans le catalogue CardCorpus est déjà sortie, elle n'est jamais ajoutée.
 Tout ajout est marqué "date non officielle" (o = 0) ; la vérification du lundi le confirme ou le corrige.
 robot.json garde ce qui a déjà été traité : une sortie corrigée ou retirée à la main ne revient pas.
@@ -18,7 +18,6 @@ from urllib.parse import urlsplit
 
 AGENT = 'ArkadexSorties/1.0 (+https://github.com/Haiku-lab/arkadex-donnees)'
 ICV2 = 'https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar'
-KKS = 'https://raw.githubusercontent.com/Haiku-lab/kks-pokemon-news./main/pokemon_news.json'
 CC = 'https://pokemon.cardcorpus.com/v1/sets/%s.json'
 MOIS = {m: i + 1 for i, m in enumerate('january february march april may june july august september october november december'.split())}
 
@@ -75,16 +74,6 @@ def icv2(page):
             yield nom, dt.date(int(m[3]), MOIS[m[1].lower()], int(m[2])).isoformat()
 
 
-def kks(texte):
-    for x in json.loads(texte).get('items', []):
-        t = x.get('title', '')
-        if x.get('country') != 'FR' or re.search(r"disponible (aujourd|maintenant|dès maintenant)|est disponible", t, re.I):
-            continue
-        m = re.search(r'M[ée]ga.?[ÉE]volution\s*[–—-]\s*([^:()]{3,40}?)(?=\s+(?:du|arrive|sera|disponible|le|est)\b|$)', t)
-        if m and re.match(r'https://', x.get('url', '')):
-            yield f'Méga-Évolution : {m[1].strip()}', x['release_date'], x['url']
-
-
 def fusion(S, E, trouves, sortis, jour):
     """S : sorties.json, E : robot.json, trouves : [(clé, nom, date, pays, lien)]."""
     ajouts = []
@@ -137,13 +126,11 @@ def main():
         sources['CardCorpus'] = 'ok'
     except Exception as e:
         sources['CardCorpus'] = f'{type(e).__name__} {e}'[:120]
-    for nom, u, f in (('ICv2', ICV2, lambda t: [(f'icv2|{norm(n)}', n, d, 'EN', ICV2) for n, d in icv2(t)]), ('KKS', KKS, lambda t: [(f'kks|{norm(n)}', n, d, 'FR', l) for n, d, l in kks(t)])):
-        try:
-            r = f(lire(u))
-            trouves += r
-            sources[nom] = f'ok, {len(r)} date(s)'
-        except Exception as e:
-            sources[nom] = f'{type(e).__name__} {e}'[:120]
+    try:
+        trouves = [(f'icv2|{norm(n)}', n, d, 'EN', ICV2) for n, d in icv2(lire(ICV2))]
+        sources['ICv2'] = f'ok, {len(trouves)} date(s)'
+    except Exception as e:
+        sources['ICv2'] = f'{type(e).__name__} {e}'[:120]
     # sans le catalogue, le garde-fou manque : on n'ajoute rien ce jour-là
     A = fusion(S, E, trouves if sortis else [], sortis or [], jour)
     if A:
