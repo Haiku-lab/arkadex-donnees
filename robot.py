@@ -9,7 +9,9 @@ import datetime as dt
 import html
 import json
 import re
+import time
 import unicodedata
+import urllib.error
 import urllib.request
 import urllib.robotparser
 from urllib.parse import urlsplit
@@ -35,7 +37,14 @@ def lire(u):
         if not r.can_fetch(AGENT, u):
             raise RuntimeError('lecture interdite par robots.txt')
     q = urllib.request.Request(u, headers={'User-Agent': AGENT})
-    return urllib.request.urlopen(q, timeout=40).read().decode('utf-8', 'replace')
+    for essai in (1, 2, 3, 4):
+        try:
+            return urllib.request.urlopen(q, timeout=40).read().decode('utf-8', 'replace')
+        except urllib.error.URLError as e:
+            # panne passagère du site : nouvel essai ; un refus (403, 404) reste un refus
+            if essai == 4 or getattr(e, 'code', 500) < 500:
+                raise
+            time.sleep(15 * essai)
 
 
 def norm(s):
