@@ -3,13 +3,14 @@
  "sources": {
   "CardCorpus": "ok",
   "ICv2": "ok, 4 date(s)",
-  "KKS": "HTTPError HTTP Error 503: Backend.max_conn reached"
+  "KKS": "ok, 1 date(s)"
  },
  "vus": {
   "icv2|valentine s box": "2027-01-15",
   "icv2|pokemon day 2027 collection": "2027-01-29",
   "icv2|mega evolution flowing fists": "2027-02-06",
-  "icv2|mega rayquaza ex premium tournament collection": "2027-02-12"
+  "icv2|mega rayquaza ex premium tournament collection": "2027-02-12",
+  "kks|mega evolution poings fluide": "2027-02-06"
  },
  "a_verifier": []
 }
