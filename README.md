@@ -11,3 +11,9 @@ Liste des sorties de cartes Pokémon lue par l'application Arkadex.
 - `u` : lien vers un article
 
 Aucun texte ni aucune image d'un autre site n'est copié ici. Projet indépendant, non affilié à Pokémon.
+
+## Mises à jour
+
+- `robot.py` : chaque jour, gratuitement, avec GitHub Actions. Il ajoute les nouvelles dates, marquées non officielles.
+- Vérification complète chaque lundi, avec Claude.
+- `verifie.py` contrôle le fichier avant chaque envoi.

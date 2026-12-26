@@ -1,0 +1,34 @@
+name: Sorties Arkadex
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 8 * * *"
+  push:
+    paths: [robot.py, .github/workflows/sorties.yml]
+
+permissions:
+  contents: write
+
+concurrency: sorties
+
+jobs:
+  sorties:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Chercher les sorties
+        run: python3 robot.py
+      - name: Vérifier la liste
+        run: python3 verifie.py
+      - name: Enregistrer
+        run: |
+          git config user.name "Robot Arkadex"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sorties.json robot.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Passage du robot quotidien"
+            git pull --rebase
+            git push
+          fi
