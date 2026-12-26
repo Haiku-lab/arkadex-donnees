@@ -1,12 +1,10 @@
 {
- "v": "1.57",
- "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.57",
+ "v": "1.58",
+ "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.58",
  "n": [
-  "Barres de progression : 8 effets au choix",
-  "Barre dorée « Terminé » à 100 %",
-  "Fiche des cartes manquantes à partager",
-  "Doubles : valeur, partage et échange",
-  "Lampe dans le scanner",
-  "82 produits scellés ajoutés"
+  "Sorties : grande affiche avec compte à rebours",
+  "Calendrier en frise ou en mois",
+  "Cloche pour être prévenu la veille d'une sortie",
+  "Nouvelle carte de collectionneur Pass métal"
  ]
 }
