@@ -12,6 +12,7 @@ Liste des sorties de cartes Pokémon lue par l'application Arkadex.
 - `t` : type (extension, coffret, deck, pokebox, autre), facultatif
 - `x` : description écrite pour Arkadex, facultative
 - `c` : contenu, facultatif
+- `p` : numéro du produit chez TCGplayer, pour sa photo, facultatif
 
 Aucun texte ni aucune image d'un autre site n'est copié ici. Projet indépendant, non affilié à Pokémon.
 
