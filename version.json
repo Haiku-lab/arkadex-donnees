@@ -1,10 +1,12 @@
 {
- "v": "1.58",
- "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.58",
+ "v": "1.59",
+ "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.59",
  "n": [
-  "Sorties : grande affiche avec compte à rebours",
-  "Calendrier en frise ou en mois",
-  "Cloche pour être prévenu la veille d'une sortie",
-  "Nouvelle carte de collectionneur Pass métal"
+  "1re édition au choix sur les anciennes séries",
+  "Prix à part pour les Poké Ball et Master Ball",
+  "Version affichée dans la collection et modifiable",
+  "Plus de faux logo sur les premières séries",
+  "Plus de rectangle bleu quand on touche un bouton",
+  "Mise à jour proposée à chaque ouverture"
  ]
 }
