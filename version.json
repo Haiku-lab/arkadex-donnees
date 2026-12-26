@@ -1,1 +1,12 @@
-{"v":"1.56","u":"https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.56","n":["Courbe du prix sur chaque carte","Message quand une nouvelle version est prête","Fausses cotes de displays cachées"]}
+{
+ "v": "1.57",
+ "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.57",
+ "n": [
+  "Barres de progression : 8 effets au choix",
+  "Barre dorée « Terminé » à 100 %",
+  "Fiche des cartes manquantes à partager",
+  "Doubles : valeur, partage et échange",
+  "Lampe dans le scanner",
+  "82 produits scellés ajoutés"
+ ]
+}
