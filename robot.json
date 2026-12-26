@@ -1,6 +1,10 @@
 {
- "passage": "",
- "sources": {},
+ "passage": "2026-12-26",
+ "sources": {
+  "CardCorpus": "ok",
+  "ICv2": "ok, 4 date(s)",
+  "KKS": "HTTPError HTTP Error 503: Backend.max_conn reached"
+ },
  "vus": {
   "icv2|valentine s box": "2027-01-15",
   "icv2|pokemon day 2027 collection": "2027-01-29",
