@@ -7,7 +7,10 @@ if jour(d['v']) > datetime.date.today() + datetime.timedelta(1): E.append('v dan
 vus = set()
 for x in d['l']:
     t = x.get('n', '?')
-    if set(x) != {'d', 'n', 'r', 'o', 'u'}: E.append(f'{t} : champs {sorted(x)}')
+    if not {'d', 'n', 'r', 'o', 'u'} <= set(x) <= {'d', 'n', 'r', 'o', 'u', 't', 'x', 'c'}: E.append(f'{t} : champs {sorted(x)}')
+    if x.get('t', 'autre') not in ('extension', 'coffret', 'deck', 'pokebox', 'autre'): E.append(f'{t} : type')
+    if 'x' in x and not (isinstance(x['x'], str) and 40 <= len(x['x']) <= 500): E.append(f'{t} : description')
+    if 'c' in x and not (isinstance(x['c'], list) and len(x['c']) <= 10 and all(isinstance(z, str) and 2 < len(z) <= 100 for z in x['c'])): E.append(f'{t} : contenu')
     try: jour(x['d'])
     except Exception: E.append(f'{t} : date')
     if not (isinstance(t, str) and 3 < len(t) <= 120): E.append(f'{t} : nom')

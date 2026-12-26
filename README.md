@@ -9,6 +9,9 @@ Liste des sorties de cartes Pokémon lue par l'application Arkadex.
 - `r` : pays (FR, EN, JP, KR, CN, TW)
 - `o` : 1 si la date est officielle, 0 sinon
 - `u` : lien vers un article
+- `t` : type (extension, coffret, deck, pokebox, autre), facultatif
+- `x` : description écrite pour Arkadex, facultative
+- `c` : contenu, facultatif
 
 Aucun texte ni aucune image d'un autre site n'est copié ici. Projet indépendant, non affilié à Pokémon.
 
