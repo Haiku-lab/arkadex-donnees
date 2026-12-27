@@ -1,12 +1,9 @@
 {
- "v": "1.59",
- "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.59",
+ "v": "1.60",
+ "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.60",
  "n": [
-  "1re édition au choix sur les anciennes séries",
-  "Prix à part pour les Poké Ball et Master Ball",
-  "Version affichée dans la collection et modifiable",
-  "Plus de faux logo sur les premières séries",
-  "Plus de rectangle bleu quand on touche un bouton",
-  "Mise à jour proposée à chaque ouverture"
+  "Créer une annonce pour Vinted ou eBay",
+  "Texte adapté : carte, gradée ou scellé",
+  "Boutons pour copier le titre, la description et le prix"
  ]
 }
