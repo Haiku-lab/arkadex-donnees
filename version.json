@@ -1,12 +1,10 @@
 {
- "v": "1.62",
- "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.62",
+ "v": "1.63",
+ "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.63",
  "n": [
-  "Nouvel outil d'échange : plusieurs échanges, historique et annulation",
-  "État des cartes reçues, complément en argent et aide pour équilibrer",
-  "Coréen et chinois, scanner, souhaits et doubles en premier",
-  "Fiche d'échange à partager",
-  "Animation et musique quand l'échange est validé",
-  "Conditions d'utilisation et cotes indicatives"
+  "Tableau achat-revente : payé, reçu et gain de chaque carte",
+  "Bouton « J'ai vendu » avec prix, frais et endroit",
+  "Bilan par mois et export pour Excel",
+  "Échange : la carte se cherche toute seule dans l'ajout à la main"
  ]
 }
