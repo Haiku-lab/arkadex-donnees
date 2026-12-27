@@ -1,9 +1,9 @@
 {
- "v": "1.66",
- "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.66",
+ "v": "1.67",
+ "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.67",
  "n": [
-  "Coffre-fort affiché avec ton gain total",
-  "Un vrai coffre, qui se remplit de billets selon ton argent",
-  "Touche le coffre pour voir les entrées et les sorties"
+  "Achats et ventes : maintenant dans Collection",
+  "Accueil : l'argent du coffre-fort dans le tableau de bord",
+  "Collection + coffre-fort : tout ce que tu as en un seul chiffre"
  ]
 }
