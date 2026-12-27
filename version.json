@@ -1,9 +1,8 @@
 {
- "v": "1.60",
- "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.60",
+ "v": "1.61",
+ "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.61",
  "n": [
-  "Créer une annonce pour Vinted ou eBay",
-  "Texte adapté : carte, gradée ou scellé",
-  "Boutons pour copier le titre, la description et le prix"
+  "Nouveau cadre pour les mises à jour",
+  "Photos des boîtes blanches réparées dans les sorties"
  ]
 }
