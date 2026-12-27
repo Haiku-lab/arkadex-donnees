@@ -1,10 +1,8 @@
 {
- "v": "1.63",
- "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.63",
+ "v": "1.64",
+ "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.64",
  "n": [
-  "Tableau achat-revente : payé, reçu et gain de chaque carte",
-  "Bouton « J'ai vendu » avec prix, frais et endroit",
-  "Bilan par mois et export pour Excel",
-  "Échange : la carte se cherche toute seule dans l'ajout à la main"
+  "Billets verts dans l'animation d'échange, selon la somme",
+  "Petit billet à la place du carré € dans l'échange et la revente"
  ]
 }
