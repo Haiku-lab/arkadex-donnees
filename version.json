@@ -1,8 +1,12 @@
 {
- "v": "1.61",
- "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.61",
+ "v": "1.62",
+ "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.62",
  "n": [
-  "Nouveau cadre pour les mises à jour",
-  "Photos des boîtes blanches réparées dans les sorties"
+  "Nouvel outil d'échange : plusieurs échanges, historique et annulation",
+  "État des cartes reçues, complément en argent et aide pour équilibrer",
+  "Coréen et chinois, scanner, souhaits et doubles en premier",
+  "Fiche d'échange à partager",
+  "Animation et musique quand l'échange est validé",
+  "Conditions d'utilisation et cotes indicatives"
  ]
 }
