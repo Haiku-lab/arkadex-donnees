@@ -1,11 +1,9 @@
 {
- "v": "1.65",
- "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.65",
+ "v": "1.66",
+ "u": "https://github.com/Haiku-lab/arkadex-app/releases/tag/v1.66",
  "n": [
-  "Coffre-fort : l'argent de tes ventes et de tes échanges",
-  "Payer une carte avec ton coffre-fort",
-  "Accueil : les souhaits que tu peux t'offrir",
-  "Ton vrai gain affiché dans l'historique des échanges",
-  "Prix faussés par une vente anormale : repérés et écartés"
+  "Coffre-fort affiché avec ton gain total",
+  "Un vrai coffre, qui se remplit de billets selon ton argent",
+  "Touche le coffre pour voir les entrées et les sorties"
  ]
 }
