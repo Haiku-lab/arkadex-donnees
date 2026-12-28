@@ -1,14 +1,17 @@
 {
- "passage": "2026-12-26",
+ "passage": "2026-12-28",
  "sources": {
   "CardCorpus": "ok",
-  "ICv2": "ok, 4 date(s)"
+  "ICv2": "ok, 7 date(s)"
  },
  "vus": {
   "icv2|valentine s box": "2027-01-15",
   "icv2|pokemon day 2027 collection": "2027-01-29",
   "icv2|mega evolution flowing fists": "2027-02-06",
-  "icv2|mega rayquaza ex premium tournament collection": "2027-02-12"
+  "icv2|mega rayquaza ex premium tournament collection": "2027-02-12",
+  "icv2|mega lucario z premium collection": "2027-03-06",
+  "icv2|pokemon tcg stacking tins": "2027-03-06",
+  "icv2|pokemon tcg wonderful waters mini tins": "2027-03-06"
  },
  "a_verifier": []
 }
